@@ -1,0 +1,16 @@
+.conatiner{
+    display : flex;
+    flex-direction: row;
+    height : 20px;
+    width : 100%;
+    margin-top: 0;
+    justify-content: space-between;
+}
+.child {
+    height : 20px;
+    padding : 20px;
+    color : aqua;
+}
+.child:hover{
+    color : rgba(0, 255, 255, 0.511)
+}
